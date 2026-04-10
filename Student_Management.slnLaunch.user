@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Student_Management\\Student_Management.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "StudentManagementUI\\StudentManagementUI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

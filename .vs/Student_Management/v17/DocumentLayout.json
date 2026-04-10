@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\niles\\OneDrive\\Documents\\Nilesh\\Dot NET\\Assessment\\Student_Management\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F164ACE8-45C7-433D-8A47-782246BB64BF}|StudentManagementUI\\StudentManagementUI.csproj|c:\\users\\niles\\onedrive\\documents\\nilesh\\dot net\\assessment\\student_management\\studentmanagementui\\views\\home\\studentdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F164ACE8-45C7-433D-8A47-782246BB64BF}|StudentManagementUI\\StudentManagementUI.csproj|solutionrelative:studentmanagementui\\views\\home\\studentdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F164ACE8-45C7-433D-8A47-782246BB64BF}|StudentManagementUI\\StudentManagementUI.csproj|c:\\users\\niles\\onedrive\\documents\\nilesh\\dot net\\assessment\\student_management\\studentmanagementui\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F164ACE8-45C7-433D-8A47-782246BB64BF}|StudentManagementUI\\StudentManagementUI.csproj|solutionrelative:studentmanagementui\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F164ACE8-45C7-433D-8A47-782246BB64BF}|StudentManagementUI\\StudentManagementUI.csproj|c:\\users\\niles\\onedrive\\documents\\nilesh\\dot net\\assessment\\student_management\\studentmanagementui\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F164ACE8-45C7-433D-8A47-782246BB64BF}|StudentManagementUI\\StudentManagementUI.csproj|solutionrelative:studentmanagementui\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F164ACE8-45C7-433D-8A47-782246BB64BF}|StudentManagementUI\\StudentManagementUI.csproj|c:\\users\\niles\\onedrive\\documents\\nilesh\\dot net\\assessment\\student_management\\studentmanagementui\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F164ACE8-45C7-433D-8A47-782246BB64BF}|StudentManagementUI\\StudentManagementUI.csproj|solutionrelative:studentmanagementui\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F164ACE8-45C7-433D-8A47-782246BB64BF}|StudentManagementUI\\StudentManagementUI.csproj|c:\\users\\niles\\onedrive\\documents\\nilesh\\dot net\\assessment\\student_management\\studentmanagementui\\views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F164ACE8-45C7-433D-8A47-782246BB64BF}|StudentManagementUI\\StudentManagementUI.csproj|solutionrelative:studentmanagementui\\views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC03A003-3DA7-408A-BF26-10BAB3816637}|Student_Management\\Student_Management.csproj|c:\\users\\niles\\onedrive\\documents\\nilesh\\dot net\\assessment\\student_management\\student_management\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC03A003-3DA7-408A-BF26-10BAB3816637}|Student_Management\\Student_Management.csproj|solutionrelative:student_management\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC03A003-3DA7-408A-BF26-10BAB3816637}|Student_Management\\Student_Management.csproj|c:\\users\\niles\\onedrive\\documents\\nilesh\\dot net\\assessment\\student_management\\student_management\\controllers\\userauthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC03A003-3DA7-408A-BF26-10BAB3816637}|Student_Management\\Student_Management.csproj|solutionrelative:student_management\\controllers\\userauthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentData.cshtml",
+              "DocumentMoniker": "C:\\Users\\niles\\OneDrive\\Documents\\Nilesh\\Dot NET\\Assessment\\Student_Management\\StudentManagementUI\\Views\\Home\\StudentData.cshtml",
+              "RelativeDocumentMoniker": "StudentManagementUI\\Views\\Home\\StudentData.cshtml",
+              "ToolTip": "C:\\Users\\niles\\OneDrive\\Documents\\Nilesh\\Dot NET\\Assessment\\Student_Management\\StudentManagementUI\\Views\\Home\\StudentData.cshtml",
+              "RelativeToolTip": "StudentManagementUI\\Views\\Home\\StudentData.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-10T07:35:18.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\niles\\OneDrive\\Documents\\Nilesh\\Dot NET\\Assessment\\Student_Management\\StudentManagementUI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "StudentManagementUI\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\niles\\OneDrive\\Documents\\Nilesh\\Dot NET\\Assessment\\Student_Management\\StudentManagementUI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "StudentManagementUI\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-10T07:30:48.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\niles\\OneDrive\\Documents\\Nilesh\\Dot NET\\Assessment\\Student_Management\\StudentManagementUI\\Views\\Home\\Login.cshtml",
+              "RelativeDocumentMoniker": "StudentManagementUI\\Views\\Home\\Login.cshtml",
+              "ToolTip": "C:\\Users\\niles\\OneDrive\\Documents\\Nilesh\\Dot NET\\Assessment\\Student_Management\\StudentManagementUI\\Views\\Home\\Login.cshtml",
+              "RelativeToolTip": "StudentManagementUI\\Views\\Home\\Login.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-10T07:25:08.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserAuthController.cs",
+              "DocumentMoniker": "C:\\Users\\niles\\OneDrive\\Documents\\Nilesh\\Dot NET\\Assessment\\Student_Management\\Student_Management\\Controllers\\UserAuthController.cs",
+              "RelativeDocumentMoniker": "Student_Management\\Controllers\\UserAuthController.cs",
+              "ToolTip": "C:\\Users\\niles\\OneDrive\\Documents\\Nilesh\\Dot NET\\Assessment\\Student_Management\\Student_Management\\Controllers\\UserAuthController.cs",
+              "RelativeToolTip": "Student_Management\\Controllers\\UserAuthController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T06:54:08.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\niles\\OneDrive\\Documents\\Nilesh\\Dot NET\\Assessment\\Student_Management\\StudentManagementUI\\Views\\Home\\Register.cshtml",
+              "RelativeDocumentMoniker": "StudentManagementUI\\Views\\Home\\Register.cshtml",
+              "ToolTip": "C:\\Users\\niles\\OneDrive\\Documents\\Nilesh\\Dot NET\\Assessment\\Student_Management\\StudentManagementUI\\Views\\Home\\Register.cshtml",
+              "RelativeToolTip": "StudentManagementUI\\Views\\Home\\Register.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-10T06:41:33.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\niles\\OneDrive\\Documents\\Nilesh\\Dot NET\\Assessment\\Student_Management\\StudentManagementUI\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "StudentManagementUI\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\niles\\OneDrive\\Documents\\Nilesh\\Dot NET\\Assessment\\Student_Management\\StudentManagementUI\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "StudentManagementUI\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T06:38:04.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\niles\\OneDrive\\Documents\\Nilesh\\Dot NET\\Assessment\\Student_Management\\Student_Management\\Program.cs",
+              "RelativeDocumentMoniker": "Student_Management\\Program.cs",
+              "ToolTip": "C:\\Users\\niles\\OneDrive\\Documents\\Nilesh\\Dot NET\\Assessment\\Student_Management\\Student_Management\\Program.cs",
+              "RelativeToolTip": "Student_Management\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T17:00:07.916Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
